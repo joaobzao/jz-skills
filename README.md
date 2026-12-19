@@ -11,7 +11,7 @@ starts with `/grill-with-docs`. Requires both plugins installed.
 ## Install
 
 ```shell
-claude plugin marketplace add ~/Documents/dev/jz-skills   # or <github-user>/jz-skills once pushed
+claude plugin marketplace add joaobzao/jz-skills
 claude plugin install jz-workflow@jz-skills
 ```
 
