@@ -1,0 +1,12 @@
+{
+  "name": "jz-skills",
+  "owner": { "name": "joaobzao" },
+  "description": "Personal Claude Code workflow and skills.",
+  "plugins": [
+    {
+      "name": "jz-workflow",
+      "source": "./plugins/jz-workflow",
+      "description": "Routes superpowers and mattpocock-skills into one workflow that starts with /grill-with-docs."
+    }
+  ]
+}

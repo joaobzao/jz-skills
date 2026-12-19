@@ -1,0 +1,6 @@
+{
+  "name": "jz-workflow",
+  "description": "Routes superpowers and mattpocock-skills into one workflow that starts with /grill-with-docs.",
+  "version": "0.1.0",
+  "author": { "name": "joaobzao" }
+}
